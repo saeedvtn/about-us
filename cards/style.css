@@ -1,0 +1,37 @@
+body {
+    font-family: Tahoma;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+}
+
+.cards {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 30%;
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px #0000001a;
+    text-align:right;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    color: #2A7A86;
+}
+
+.card p {
+    line-height: 2;
+    color: #555;
+}
